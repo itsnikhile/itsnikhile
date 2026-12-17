@@ -38,18 +38,24 @@
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/star-dark.svg"><img src="assets/icons/star-light.svg" width="24" height="24" align="top" alt=""></picture> Featured Projects
 
 <p align="center">
-  <a href="https://github.com/itsnikhile/rag-mcp-pipeline">
-    <img src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=itsnikhile&repo=rag-mcp-pipeline&theme=tokyonight&hide_border=false&show_owner=false" />
+  <a href="https://github.com/itsnikhile/production-agent-platform">
+    <img src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=itsnikhile&repo=production-agent-platform&theme=tokyonight&hide_border=false" />
   </a>
-  <a href="https://github.com/itsnikhile/llm-data-pipeline">
-    <img src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=itsnikhile&repo=llm-data-pipeline&theme=tokyonight&hide_border=false" />
+  <a href="https://github.com/itsnikhile/rag-mcp-pipeline">
+    <img src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=itsnikhile&repo=rag-mcp-pipeline&theme=tokyonight&hide_border=false" />
   </a>
 </p>
 
 <p align="center">
+  <a href="https://github.com/itsnikhile/llm-data-pipeline">
+    <img src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=itsnikhile&repo=llm-data-pipeline&theme=tokyonight&hide_border=false" />
+  </a>
   <a href="https://github.com/itsnikhile/multi-mcp-data-swarm">
     <img src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=itsnikhile&repo=multi-mcp-data-swarm&theme=tokyonight&hide_border=false" />
   </a>
+</p>
+
+<p align="center">
   <a href="https://github.com/itsnikhile/claude-mcp-data-engineer">
     <img src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=itsnikhile&repo=claude-mcp-data-engineer&theme=tokyonight&hide_border=false" />
   </a>
