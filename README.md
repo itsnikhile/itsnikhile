@@ -1,4 +1,3 @@
-
 <!-- HEADER BANNER -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0C29,50:302B63,100:24243E&height=180&section=header&text=Nikhil%20E&fontSize=48&fontColor=ffffff&animation=fadeIn&desc=AI%20%7C%20Data%20%7C%20Cloud%20Engineer&descSize=18&descAlignY=75&descAlign=50" />
@@ -7,7 +6,7 @@
 <h2 align="center">👋 Hola, I'm <span style="color:#A78BFA">Nikhil</span></h2>
 
 <p align="center">
-  <strong>Sr. AI & Data Engineer • Cloud Architect • Agentic Systems Builder • LLM Systems Specialist</strong><br>
+  <strong>Sr. AI & Data Engineer | Agentic AI, RAG and MCP | Cloud Architect</strong><br>
   Building agentic AI systems, RAG pipelines, LLM applications, and scalable cloud data platforms ⚡
 </p>
 
@@ -66,6 +65,31 @@
 
 ---
 
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/milestone-dark.svg"><img src="assets/icons/milestone-light.svg" width="24" height="24" align="top" alt=""></picture> Key Impact Snapshot
+
+| Area | Result |
+|--------|---------|
+| Multi-Agent Systems | Supervisor and parallel workers with a reviewer, eval gate at **28 of 29** tasks passed (96.5%) |
+| Production Agent Platform | Hybrid RAG, MCP tools, and human approval, eval gate at **35 of 36** questions passed (97.2%) |
+| RAG and Retrieval | Measured in public notebooks, hybrid search beat vector only on SciFact (nDCG@10 **0.701**, tuned on held out train data) |
+| Experience | **8+ years** across finance, retail, and higher education data platforms |
+| Certifications | **15**, including Databricks Data Engineer Professional, Google Professional Data Engineer, and AWS Data Engineer Associate |
+| Research | Peer reviewer for Springer Nature Discover Artificial Intelligence, two accepted IEEE papers |
+
+---
+
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/rocket-dark.svg"><img src="assets/icons/rocket-light.svg" width="24" height="24" align="top" alt=""></picture> What I'm Building with AI
+
+| Area | What it does |
+|---|---|
+| **[Multi-Agent Systems](https://github.com/itsnikhile/multi-agent-ops-platform)** | A supervisor plans the task, research and data workers run in parallel, and a reviewer checks the evidence before anything ships. |
+| **[Agentic RAG & Context Engineering](https://github.com/itsnikhile/production-agent-platform)** | Hybrid search with citations, guardrails, and human approval before any write. |
+| **[MCP Servers](https://github.com/itsnikhile/claude-mcp-data-engineer)** | 7 data engineering tools for Claude, one toolset shared across agents. |
+| **[AI Evals & Observability](https://github.com/itsnikhile/multi-agent-ops-platform)** | Routing, citations, and refusal scored on every run, with tracing per agent. |
+| **AI + Analytics** | Databricks AI/BI and Power BI for reporting people actually use. |
+
+---
+
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/verified-dark.svg"><img src="assets/icons/verified-light.svg" width="24" height="24" align="top" alt=""></picture> Certifications
 
 ### AI & Data
@@ -105,25 +129,6 @@
   </tr>
 </table>
 
-#### Databricks Academy Knowledge Badges
-
-<table align="center">
-  <tr>
-    <td align="center" width="130">
-          <a href="https://www.credential.net/9aef607e-4fe8-47c0-8e6b-91e7b0e32aa6"><img src="https://api.accredible.com/v1/credential/generate_baked_badge?credential_id=197493026" width="80" alt="Knowledge Badge - AI/BI for Data Analysts" /></a><br />
-          <sub><b>Knowledge Badge - AI/BI for Data Analysts</b><br />2026</sub>
-        </td>
-    <td align="center" width="130">
-          <a href="https://www.credential.net/25a307f8-7885-4048-a7de-6eaad0f33df6"><img src="https://api.accredible.com/v1/credential/generate_baked_badge?credential_id=197492955" width="80" alt="Knowledge Badge - SQL Analytics on Databricks" /></a><br />
-          <sub><b>Knowledge Badge - SQL Analytics on Databricks</b><br />2026</sub>
-        </td>
-    <td align="center" width="130">
-          <a href="https://www.credential.net/447cbe5b-9fee-414e-adc9-e97ff0d6521d"><img src="https://api.accredible.com/v1/credential/generate_baked_badge?credential_id=172572934" width="80" alt="Knowledge Badge - Introduction to Apache Spark" /></a><br />
-          <sub><b>Knowledge Badge - Introduction to Apache Spark</b><br />2026</sub>
-        </td>
-  </tr>
-</table>
-
 ### Streaming & Orchestration
 
 <table align="center">
@@ -143,19 +148,47 @@
   </tr>
 </table>
 
-### Cloud, Databases & Platforms
-
+### Cloud and Databases
 <table align="center">
   <tr>
-    <td align="center" width="160">
+<td align="center" width="160">
           <a href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=F8746C3E557C8A8765DEBDAEA835D4DF980AA6A7CB800356307BB31EEE577331"><img src="https://raw.githubusercontent.com/itsnikhile/itsnikhile/main/assets/badges/oracle-odbcs25cp-badge.png" width="110" alt="Oracle Cloud Database Services 2025 Certified Professional" /></a><br />
           <sub><b>Oracle Cloud Database Services 2025 Certified Professional</b><br />Issued Aug 2025, Expires Sep 2027</sub>
         </td>
-    <td align="center" width="160">
+  </tr>
+</table>
+
+<details>
+<summary><b>More credentials: knowledge badges, Airtable, courses and previously held</b></summary>
+
+
+#### Databricks Academy Knowledge Badges
+
+<table align="center">
+  <tr>
+    <td align="center" width="130">
+          <a href="https://www.credential.net/9aef607e-4fe8-47c0-8e6b-91e7b0e32aa6"><img src="https://api.accredible.com/v1/credential/generate_baked_badge?credential_id=197493026" width="80" alt="Knowledge Badge - AI/BI for Data Analysts" /></a><br />
+          <sub><b>Knowledge Badge - AI/BI for Data Analysts</b><br />2026</sub>
+        </td>
+    <td align="center" width="130">
+          <a href="https://www.credential.net/25a307f8-7885-4048-a7de-6eaad0f33df6"><img src="https://api.accredible.com/v1/credential/generate_baked_badge?credential_id=197492955" width="80" alt="Knowledge Badge - SQL Analytics on Databricks" /></a><br />
+          <sub><b>Knowledge Badge - SQL Analytics on Databricks</b><br />2026</sub>
+        </td>
+    <td align="center" width="130">
+          <a href="https://www.credential.net/447cbe5b-9fee-414e-adc9-e97ff0d6521d"><img src="https://api.accredible.com/v1/credential/generate_baked_badge?credential_id=172572934" width="80" alt="Knowledge Badge - Introduction to Apache Spark" /></a><br />
+          <sub><b>Knowledge Badge - Introduction to Apache Spark</b><br />2026</sub>
+        </td>
+  </tr>
+</table>
+
+#### Airtable
+<table align="center">
+  <tr>
+<td align="center" width="160">
           <a href="https://verify.skilljar.com/c/xany25ryqbkq"><img src="https://raw.githubusercontent.com/itsnikhile/itsnikhile/main/assets/badges/airtable-admin-badge.png" width="110" alt="Airtable Admin Certification" /></a><br />
           <sub><b>Airtable Admin Certification</b><br />Issued Jun 2025, Expires Jul 2027</sub>
         </td>
-    <td align="center" width="160">
+<td align="center" width="160">
           <a href="https://verify.skilljar.com/c/7o2673krk52f"><img src="https://raw.githubusercontent.com/itsnikhile/itsnikhile/main/assets/badges/airtable-builder-badge.png" width="110" alt="Airtable Builder Certification" /></a><br />
           <sub><b>Airtable Builder Certification</b><br />Issued Jun 2025, Expires Jul 2027</sub>
         </td>
@@ -202,30 +235,8 @@
 
 <p align="center"><sub>Previously held: <a href="https://learn.microsoft.com/api/credentials/share/en-us/NikhilEatalpacka-8669/37A20F1F25AD8FE0?sharingId=5C354DD1D169E5B8">Azure AI Engineer Associate</a> (expired Nov 2025) · <a href="https://learn.microsoft.com/api/credentials/share/en-us/NikhilEatalpacka-8669/3878BF56F89E6FC5?sharingId=5C354DD1D169E5B8">Azure Data Engineer Associate</a> (expired May 2025)</sub></p>
 
----
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/milestone-dark.svg"><img src="assets/icons/milestone-light.svg" width="24" height="24" align="top" alt=""></picture> Key Impact Snapshot
-
-| Area | Result |
-|--------|---------|
-| Multi-Agent Systems | Supervisor and parallel workers with a reviewer, eval gate at **28 of 29** tasks passed (96.5%) |
-| Production Agent Platform | Hybrid RAG, MCP tools, and human approval, eval gate at **35 of 36** questions passed (97.2%) |
-| RAG and Retrieval | Measured in public notebooks, hybrid search beat vector only on SciFact (nDCG@10 **0.701**, tuned on held out train data) |
-| Experience | **8+ years** across finance, retail, and higher education data platforms |
-| Certifications | **15**, including Databricks Data Engineer Professional, Google Professional Data Engineer, and AWS Data Engineer Associate |
-| Research | Peer reviewer for Springer Nature Discover Artificial Intelligence, two accepted IEEE papers |
-
----
-
-## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/rocket-dark.svg"><img src="assets/icons/rocket-light.svg" width="24" height="24" align="top" alt=""></picture> What I'm Building with AI
-
-| Area | What it does |
-|---|---|
-| **[Multi-Agent Systems](https://github.com/itsnikhile/multi-agent-ops-platform)** | A supervisor plans the task, research and data workers run in parallel, and a reviewer checks the evidence before anything ships. |
-| **[Agentic RAG & Context Engineering](https://github.com/itsnikhile/production-agent-platform)** | Hybrid search with citations, guardrails, and human approval before any write. |
-| **[MCP Servers](https://github.com/itsnikhile/claude-mcp-data-engineer)** | 7 data engineering tools for Claude, one toolset shared across agents. |
-| **[AI Evals & Observability](https://github.com/itsnikhile/multi-agent-ops-platform)** | Routing, citations, and refusal scored on every run, with tracing per agent. |
-| **AI + Analytics** | Databricks AI/BI and Power BI for reporting people actually use. |
+</details>
 
 ---
 
@@ -291,18 +302,6 @@
 </p>
 
 ---
-
-## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/graph-dark.svg"><img src="assets/icons/graph-light.svg" width="24" height="24" align="top" alt=""></picture> GitHub Stats
-![](https://github-readme-stats.anuraghazra1.vercel.app/api?username=itsnikhile&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false&show_icons=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=itsnikhile&theme=tokyonight&hide_border=false)<br/>
-![](https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=itsnikhile&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
-## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/pulse-dark.svg"><img src="assets/icons/pulse-light.svg" width="24" height="24" align="top" alt=""></picture> GitHub Profile Summary
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=itsnikhile&theme=tokyonight)<br/>
-![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=itsnikhile&theme=tokyonight)
----
-
-![](https://komarev.com/ghpvc/?username=itsnikhile&color=6)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnikhile/itsnikhile/output/github-snake-dark.svg" />
