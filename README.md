@@ -96,8 +96,8 @@
           <sub><b>Google Professional Data Engineer</b><br />Issued May 2025, Expires Jun 2027</sub>
         </td>
     <td align="center" width="160">
-          <a href="https://www.credly.com/badges/fd9eb058-fd3c-42cb-be60-ff9166569a73/linked_in_profile"><img src="https://raw.githubusercontent.com/itsnikhile/itsnikhile/main/assets/badges/aws-data-engineer.png" width="110" alt="AWS Certified Data Engineer – Associate" /></a><br />
-          <sub><b>AWS Certified Data Engineer – Associate</b><br />Issued Dec 2024, Expires Dec 2027</sub>
+          <a href="https://www.credly.com/badges/fd9eb058-fd3c-42cb-be60-ff9166569a73/linked_in_profile"><img src="https://raw.githubusercontent.com/itsnikhile/itsnikhile/main/assets/badges/aws-data-engineer.png" width="110" alt="AWS Certified Data Engineer - Associate" /></a><br />
+          <sub><b>AWS Certified Data Engineer - Associate</b><br />Issued Dec 2024, Expires Dec 2027</sub>
         </td>
   </tr>
 </table>
@@ -220,7 +220,7 @@
 | Area | What it does |
 |---|---|
 | **[Agentic RAG & Context Engineering](https://github.com/itsnikhile/rag-mcp-pipeline)** | RAG systems that answer from real enterprise data, with citations. Built to hold up in production. |
-| **[Multi-Agent Systems](https://github.com/itsnikhile/multi-mcp-data-swarm)** | LangGraph agents that work together — supervisor pattern, tool calling — and get work done end to end. |
+| **[Multi-Agent Systems](https://github.com/itsnikhile/multi-mcp-data-swarm)** | LangGraph agents that work together (supervisor pattern, tool calling) and get work done end to end. |
 | **[MCP Servers](https://github.com/itsnikhile/claude-mcp-data-engineer)** | Custom MCP servers that let Claude use enterprise data safely. One set of tools, shared across agents. |
 | **[AI Evals & Observability](https://github.com/itsnikhile/rag-mcp-pipeline)** | Retrieval evals as a proper endpoint (precision@k, recall@k, MRR), so I can see when the system starts drifting. |
 | **AI + Analytics** | Databricks AI/BI and Power BI for reporting people actually use. |
