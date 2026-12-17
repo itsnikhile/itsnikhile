@@ -208,13 +208,12 @@
 
 | Area | Result |
 |--------|---------|
-| AI Agents & RAG Systems | **5+** agents and RAG systems I built, now running in production |
-| Enterprise Data Pipelines | **25+** pipelines running in production |
-| Data at Scale | **10TB+** of data processed |
-| Performance | **~40%** faster workflows |
-| Cloud Cost Optimization | **~30%** cut from cloud spend |
-| Platform Reliability | **99.9%** uptime in production |
-| Business Impact | **15+** teams and business units relying on the data & AI |
+| Multi-Agent Systems | Supervisor and parallel workers with a reviewer, eval gate at **28 of 29** tasks passed (96.5%) |
+| Production Agent Platform | Hybrid RAG, MCP tools, and human approval, eval gate at **35 of 36** questions passed (97.2%) |
+| RAG and Retrieval | Measured in public notebooks, hybrid search beat vector only on SciFact (nDCG@10 **0.701**, tuned on held out train data) |
+| Experience | **8+ years** across finance, retail, and higher education data platforms |
+| Certifications | **15**, including Databricks Data Engineer Professional, Google Professional Data Engineer, and AWS Data Engineer Associate |
+| Research | Peer reviewer for Springer Nature Discover Artificial Intelligence, two accepted IEEE papers |
 
 ---
 
@@ -222,10 +221,10 @@
 
 | Area | What it does |
 |---|---|
-| **[Agentic RAG & Context Engineering](https://github.com/itsnikhile/rag-mcp-pipeline)** | RAG systems that answer from real enterprise data, with citations. Built to hold up in production. |
-| **[Multi-Agent Systems](https://github.com/itsnikhile/multi-mcp-data-swarm)** | LangGraph agents that work together (supervisor pattern, tool calling) and get work done end to end. |
-| **[MCP Servers](https://github.com/itsnikhile/claude-mcp-data-engineer)** | Custom MCP servers that let Claude use enterprise data safely. One set of tools, shared across agents. |
-| **[AI Evals & Observability](https://github.com/itsnikhile/rag-mcp-pipeline)** | Retrieval evals as a proper endpoint (precision@k, recall@k, MRR), so I can see when the system starts drifting. |
+| **[Multi-Agent Systems](https://github.com/itsnikhile/multi-agent-ops-platform)** | A supervisor plans the task, research and data workers run in parallel, and a reviewer checks the evidence before anything ships. |
+| **[Agentic RAG & Context Engineering](https://github.com/itsnikhile/production-agent-platform)** | Hybrid search with citations, guardrails, and human approval before any write. |
+| **[MCP Servers](https://github.com/itsnikhile/claude-mcp-data-engineer)** | 7 data engineering tools for Claude, one toolset shared across agents. |
+| **[AI Evals & Observability](https://github.com/itsnikhile/multi-agent-ops-platform)** | Routing, citations, and refusal scored on every run, with tracing per agent. |
 | **AI + Analytics** | Databricks AI/BI and Power BI for reporting people actually use. |
 
 ---
